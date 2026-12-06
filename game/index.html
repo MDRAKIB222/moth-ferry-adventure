@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Moth Ferry — a point-and-click crossing</title>
+<style>
+  html,body{margin:0;padding:0;background:#0b1020;height:100%;overflow:hidden}
+  #wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;
+        background:radial-gradient(1200px 600px at 50% 30%,#1b2547 0%,#0b1020 70%)}
+  canvas{width:min(100vw,calc(100vh*1280/480));height:auto;image-rendering:auto;
+         box-shadow:0 18px 60px rgba(0,0,0,.65);border-radius:6px;cursor:none}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="480"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

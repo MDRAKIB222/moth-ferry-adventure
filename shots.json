@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover" },
+  { "name": "2-ferryman.jpg", "query": "?shot=ferryman" },
+  { "name": "3-chapel.jpg", "query": "?shot=chapel" },
+  { "name": "4-dawn.jpg", "query": "?shot=ending" }
+]
